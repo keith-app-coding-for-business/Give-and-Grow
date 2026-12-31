@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard | Give &amp; Grow</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="dash">
+<div class="layout">
+<aside>
+<a class="brand org" href="index.html"></a>
+<button class="tab" data-tab="overview" aria-current="page">⌂ &nbsp;Overview</button>
+<button class="tab" data-tab="profile">◯ &nbsp;Profile</button>
+<div class="who"><small id="userEmail"></small><br><button class="link" id="out">Sign out</button></div>
+</aside>
+<main class="content">
+<div id="overview">
+<h1 id="hello">Welcome</h1>
+<div class="hero"><div><h2 id="heroTitle">Loading…</h2><p id="heroText"></p></div><a class="btn" id="heroBtn" hidden></a></div>
+<div class="tiles">
+<div class="card tile"><small>Library</small><h3>Resources</h3><p>Guides to help you grow.</p><button class="link" data-open="resources">View resources</button></div>
+<div class="card tile"><small>News</small><h3>Updates</h3><p>Announcements from our team.</p><button class="link" data-open="updates">Read updates</button></div>
+<div class="card tile"><small>Meetings</small><h3>Next catch up</h3><p id="nextText">Not scheduled yet.</p><button class="link" data-open="catchup">See details</button></div>
+</div>
+<h2 style="font-size:1.5rem;margin-top:60px">Coming to your dashboard</h2>
+<div class="cols"><div><p><b style="color:var(--ink)">Goals</b><br>Track what you want from your mentorship.</p></div><div><p><b style="color:var(--ink)">Courses</b><br>Lessons to help you grow and, later, mentor others.</p></div></div>
+</div>
+<div id="profile" hidden><h1>Profile</h1><div class="card" id="details"></div></div>
+</main>
+</div>
+<dialog id="pop"><h2 id="popTitle"></h2><div id="popBody"></div><form method="dialog"><button class="alt">Close</button></form></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>
