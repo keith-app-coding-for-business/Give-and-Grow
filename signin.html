@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in | Give &amp; Grow</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="w" id="nav"></nav>
+<main>
+<section><div class="w narrow card"><h1 id="title">Sign in</h1>
+<form id="form"><label>Email<input id="email" type="email" autocomplete="username" required></label>
+<label>Password<input id="password" type="password" required></label>
+<label id="confirmBox" hidden>Confirm password<input id="confirm" type="password" autocomplete="new-password"></label>
+<button id="go">Sign in</button></form>
+<p id="forgot"></p>
+<p class="msg" id="err" role="alert"></p><p id="swap"></p></div></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="signin.js"></script>
+</body>
+</html>
